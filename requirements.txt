@@ -1,0 +1,4 @@
+strands-agents[anthropic]
+streamlit
+pdfplumber
+python-dotenv
